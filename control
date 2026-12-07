@@ -1,0 +1,9 @@
+Package: com.yezi.eggspeed
+Name: EggSpeed
+Version: 1.0.0
+Architecture: iphoneos-arm
+Description: Unity speed multiplier tweak for Egg Inc (10x local speed)
+Maintainer: yezi
+Author: yezi
+Section: Tweaks
+Depends: mobilesubstrate
